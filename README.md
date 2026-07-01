@@ -1,21 +1,22 @@
 # Email Form
 
-Міні-проєкт на чистому PHP з формою зворотного зв’язку.
+A mini-project built with pure PHP featuring a contact form.
 
-## Функціонал
+## Features
 
-- Поле "Ім’я" - необов’язкове
-- Поле "Email" - обов’язкове
-- Поле "Повідомлення" - необов’язкове
-- Серверна валідація email
-- Виведення повідомлень про помилки
-- Відправка листа на email
-- Захист форми через CSRF-токен
-- PRG-патерн для захисту від повторної відправки форми після оновлення сторінки
+* The "Name" field is optional
+* The "Email" field is required
+* The "Message" field is optional
+* Server-side email validation
+* Error message display
+* Sending an email
+* CSRF token form protection
+* PRG pattern to prevent duplicate form submissions after page refresh
 
-## Налаштування
+## Configuration
 
-У файлі `app/config.php` потрібно вказати email відправника:
+In the `app/config.php` file, specify the sender email:
 
 ```php
 'from_email' => 'info@your-domain.com',
+```
